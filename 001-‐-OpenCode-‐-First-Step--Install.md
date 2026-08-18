@@ -2,6 +2,8 @@
 
 [NodeJS](https://nodejs.org/en/download)
 ## Auto configuration 
+
+start.bat
 ```Bat
 @echo off
 echo ========================================
@@ -20,6 +22,7 @@ if exist "%~dp0node-exe-path.txt" (
 pause
 ```
 
+Get-NodeInfo.ps1
 ```Powershell
 # Get-NodeInfo.ps1
 # Faz o download e extrai a versao mais atual do Node.js
