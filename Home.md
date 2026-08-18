@@ -1,4 +1,6 @@
-Welcome to the opencode wiki!
+# Welcome to the opencode wiki!
+
+https://nodejs.org/en/download
 
 |node.js install|
 |--|
@@ -13,4 +15,10 @@ Edit PATH Add Current Diretory
 $currentPath = [Environment]::GetEnvironmentVariable("Path", "User")
 $newPath = $currentPath + ";[standalone configuration dir"]
 [Environment]::SetEnvironmentVariable("Path", $newPath, "User")
+```
+
+next 
+
+```typescript
+npm init -y
 ```
