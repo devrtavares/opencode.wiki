@@ -13,7 +13,7 @@ Edit PATH Add Current Diretory
 
 ```powershell
 $currentPath = [Environment]::GetEnvironmentVariable("Path", "User")
-$newPath = $currentPath + ";[standalone configuration dir"]
+$newPath = $currentPath + ";[standalone configuration dir]"
 [Environment]::SetEnvironmentVariable("Path", $newPath, "User")
 ```
 
