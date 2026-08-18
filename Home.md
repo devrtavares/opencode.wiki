@@ -22,3 +22,9 @@ next
 ```typescript
 npm init -y
 ```
+
+next
+
+```typescript
+npm install -g opencode-ai
+```
