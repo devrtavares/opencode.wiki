@@ -178,3 +178,11 @@ pause
     exit 1
 }
 ```
+
+Por ultimo instalar o opencode
+```Powershell
+npm install -g opencode-ai
+```
+
+
+para começar a programar basta abrir um cmd em qualquer pasta de projeto ou vazia e digitar **opencode**
